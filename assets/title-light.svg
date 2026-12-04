@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="92" viewBox="0 0 640 92" role="img" aria-label="你好，我是 Hann。I build small tools that I use every day.">
+<style>
+text{font-family:-apple-system,"Segoe UI","PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif}
+.a{animation:t 1.4s steps(11,end) both}
+.b{animation:t 2s steps(40,end) 1.5s both}
+.c{animation:blink 1s steps(1) infinite}
+@keyframes t{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@keyframes blink{50%{opacity:0}}
+@media (prefers-reduced-motion:reduce){.a,.b,.c{animation:none}}
+</style>
+<clipPath id="p"><rect class="a" width="640" height="50"/></clipPath>
+<clipPath id="q"><rect class="b" y="50" width="640" height="42"/></clipPath>
+<g clip-path="url(#p)"><text x="2" y="38" font-size="34" font-weight="700" fill="#192840">你好，我是 Hann<tspan class="c" dx="4" font-weight="300" fill="#0f766e">|</tspan></text></g>
+<g clip-path="url(#q)"><text x="2" y="76" font-size="19" fill="#4b5b70">I build small tools that I use every day.</text></g>
+</svg>
